@@ -1,0 +1,4 @@
+
+Чтобы заморозить фронт после нажатия какой-то кнопки ( #city - это селектор кнопки)- Удлбно для дебага всяких выпадающих списков
+
+document.querySelector('#city').addEventListener('click', function() {setTimeout(() => { debugger; }, 100);})
